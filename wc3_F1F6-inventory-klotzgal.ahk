@@ -18,12 +18,14 @@ bInChatRoom := False
 Return ; End Auto-Execute Section
 
 ; QuickCast
-; Do not send F1 afterward: it reselects the hero and can recenter the camera.
 QuickCast(key)
 {
   SendInput, {%key%}
   Sleep, 10
   Click, Left
+  ; Optional hero reselection after the automatic click. Disabled because
+  ; repeated Blink casts could move the camera back to the pre-Blink position.
+  SendInput, {F1}
 }
 
 SelfCastDoubleTap(key)
