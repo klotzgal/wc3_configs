@@ -615,11 +615,11 @@ Researchhotkey=R
 Hotkey=C
 Buttonpos=2,2
 [A24b]
-Tip=[|cff81BAFFD|r] Push Out Spirits - [|cffffcc00Level 1|r],[|cff81BAFFD|r] Push Out Spirits - [|cffffcc00Level 2|r],[|cff81BAFFD|r] Push Out Spirits - [|cffffcc00Level 3|r],[|cff81BAFFD|r] Push Out Spirits - [|cffffcc00Level 4|r]
-Hotkey=D
-[A24a]
-Tip=[|cff81BAFFF|r] Pull In Spirits - [|cffffcc00Level 1|r],[|cff81BAFFF|r] Pull In Spirits - [|cffffcc00Level 2|r],[|cff81BAFFF|r] Pull In Spirits - [|cffffcc00Level 3|r],[|cff81BAFFF|r] Pull In Spirits - [|cffffcc00Level 4|r]
+Tip=[|cff81BAFFF|r] Push Out Spirits - [|cffffcc00Level 1|r],[|cff81BAFFF|r] Push Out Spirits - [|cffffcc00Level 2|r],[|cff81BAFFF|r] Push Out Spirits - [|cffffcc00Level 3|r],[|cff81BAFFF|r] Push Out Spirits - [|cffffcc00Level 4|r]
 Hotkey=F
+[A24a]
+Tip=[|cff81BAFFD|r] Pull In Spirits - [|cffffcc00Level 1|r],[|cff81BAFFD|r] Pull In Spirits - [|cffffcc00Level 2|r],[|cff81BAFFD|r] Pull In Spirits - [|cffffcc00Level 3|r],[|cff81BAFFD|r] Pull In Spirits - [|cffffcc00Level 4|r]
+Hotkey=D
 [A1ta]
 Tip=[|cff81BAFFQ|r] Tether - [|cffffcc00Level 1|r],[|cff81BAFFQ|r] Tether - [|cffffcc00Level 2|r],[|cff81BAFFQ|r] Tether - [|cffffcc00Level 3|r],[|cff81BAFFQ|r] Tether - [|cffffcc00Level 4|r]
 Researchtip="[|cff81BAFFQ|r] Learn Tether - [|cffffcc00Level %d|r]"
@@ -4129,10 +4129,12 @@ Unhotkey=Q
 
 // HUMAN - Peasant, Militia, and Arcane Tower
 [amic]
-Tip=(|cffffcc00W|r) Call to Arms
-UnTip=(|cffffcc00W|r) Back to Work
-Hotkey=W
-Unhotkey=W
+Tip=(|cffffcc00X|r) Call to Arms
+UnTip=(|cffffcc00C|r) Back to Work
+Hotkey=X
+Unhotkey=C
+Buttonpos=1,2
+Unbuttonpos=2,2
 
 [ahta]
 Tip=(|cffffcc00Q|r) Reveal
@@ -4703,20 +4705,25 @@ Unhotkey=R
 
 // NIGHT ELF - Ancients and Tree of Life
 [aro1]
-Tip=(|cffffcc00E|r) Root
-UnTip=(|cffffcc00E|r) Uproot
-Hotkey=E
-Unhotkey=E
+Tip=(|cffffcc00C|r) Root
+UnTip=(|cffffcc00C|r) Uproot
+Hotkey=C
+Unhotkey=C
+Buttonpos=2,2
+Unbuttonpos=2,2
 
 [aro2]
-Tip=(|cffffcc00E|r) Root
-UnTip=(|cffffcc00E|r) Uproot
-Hotkey=E
-Unhotkey=E
+Tip=(|cffffcc00C|r) Root
+UnTip=(|cffffcc00C|r) Uproot
+Hotkey=C
+Unhotkey=C
+Buttonpos=2,2
+Unbuttonpos=2,2
 
 [aeat]
-Tip=(|cffffcc00Q|r) Eat Tree
-Hotkey=Q
+Tip=(|cffffcc00X|r) Eat Tree
+Hotkey=X
+Buttonpos=1,2
 
 [adri]
 Tip=(|cffffcc00W|r) Unload All
@@ -4725,6 +4732,7 @@ Hotkey=W
 [aent]
 Tip=(|cffffcc00W|r) Entangle Gold Mine
 Hotkey=W
+Buttonpos=1,0
 
 // Night Elf - Moon Well and Wisp
 [ambt]
@@ -5936,6 +5944,111 @@ Buttonpos=0,1
 Tip=(|cffffcc00S|r) Build Altar of the Depths
 Hotkey=S
 Buttonpos=1,1
+
+// Human - Scout Tower upgrades
+
+[hatw]
+Tip=(|cffffcc00Q|r) Upgrade to Arcane Tower
+Hotkey=Q
+Buttonpos=0,0
+
+[hgtw]
+Tip=(|cffffcc00W|r) Upgrade to Guard Tower
+Hotkey=W
+Buttonpos=1,0
+
+[hctw]
+Tip=(|cffffcc00E|r) Upgrade to Cannon Tower
+Hotkey=E
+Buttonpos=2,0
+
+// Main buildings - rally, tier upgrades, and research.
+// Worker training is listed with the other training buttons below.
+
+[CmdRally]
+Tip=(|cffffcc00F|r) Set Rally Point
+Hotkey=F
+
+[ARal]
+Buttonpos=3,1
+
+// Human
+
+[hkee]
+Tip=(|cffffcc00Z|r) Upgrade to Keep
+Hotkey=Z
+Buttonpos=0,2
+
+[hcas]
+Tip=(|cffffcc00Z|r) Upgrade to Castle
+Hotkey=Z
+Buttonpos=0,2
+
+[rhpm]
+Tip=(|cffffcc00R|r) Research Backpack
+Hotkey=R
+Buttonpos=3,0
+
+// Orc
+
+[ostr]
+Tip=(|cffffcc00Z|r) Upgrade to Stronghold
+Hotkey=Z
+Buttonpos=0,2
+
+[ofrt]
+Tip=(|cffffcc00Z|r) Upgrade to Fortress
+Hotkey=Z
+Buttonpos=0,2
+
+[ropg]
+Tip=(|cffffcc00E|r) Research Pillage
+Hotkey=E
+Buttonpos=2,0
+
+[ropm]
+Tip=(|cffffcc00R|r) Research Backpack
+Hotkey=R
+Buttonpos=3,0
+
+// Undead
+
+[unp1]
+Tip=(|cffffcc00Z|r) Upgrade to Halls of the Dead
+Hotkey=Z
+Buttonpos=0,2
+
+[unp2]
+Tip=(|cffffcc00Z|r) Upgrade to Black Citadel
+Hotkey=Z
+Buttonpos=0,2
+
+[rupm]
+Tip=(|cffffcc00R|r) Research Backpack
+Hotkey=R
+Buttonpos=3,0
+
+// Night Elf
+
+[etoa]
+Tip=(|cffffcc00Z|r) Upgrade to Tree of Ages
+Hotkey=Z
+Buttonpos=0,2
+
+[etoe]
+Tip=(|cffffcc00Z|r) Upgrade to Tree of Eternity
+Hotkey=Z
+Buttonpos=0,2
+
+[renb]
+Tip=(|cffffcc00E|r) Research Nature's Blessing
+Hotkey=E
+Buttonpos=2,0
+
+[repm]
+Tip=(|cffffcc00R|r) Research Backpack
+Hotkey=R
+Buttonpos=3,0
 
 // Training buttons follow QWER / ASDF / ZXCV by command-card position.
 // This includes workers and heroes in their production buildings.
