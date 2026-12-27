@@ -23,8 +23,8 @@ QuickCast(key)
   SendInput, {%key%}
   Sleep, 10
   Click, Left
-  ; Optional hero reselection after the automatic click. Disabled because
-  ; repeated Blink casts could move the camera back to the pre-Blink position.
+  ; Reselect the hero after the automatic click. Repeated Blink casts may
+  ; move the camera back to the pre-Blink position; comment out F1 if needed.
   SendInput, {F1}
 }
 
